@@ -1,11 +1,13 @@
 A Python tool to simulate how a mass on a spring vibrates, and how mass and damping change the motion. Built with NumPy and Matplotlib.
 
 *Problem*
+
 A mass attached to a spring, pulled from its natural position and released, oscillates back and forth. Two questions:
 1.  How fast does it bounce, and how does the mass change that?
 2.  How does damping make the bounces die down over time?
 
 *Theory*
+
 The spring pulls back with Hooke's law:              F = -k * x
 (where k is the spring stiffness (N/m) and x is the displacement. The minus sign means the force always acts opposite to the displacement, pulling the mass back)
 For a mass m pulled to x0 and released from rest, the displacement over time is:
@@ -17,6 +19,7 @@ Displacement (with damping involved) :           x(t) = x0 * exp(-zeta * w * t) 
 {where zeta is the damping ratio. zeta = 0 means no damping (bounces never die); larger zeta means the motion dies down faster.}
 
 *What the program does*
+
 The user enters mass, spring stiffness, and initial displacement. It produces two graphs:
 1.  Effect of damping (diff zeta.png) — undamped motion compared with damping ratios 0.05, 0.1 and 0.3.
 2.  Effect of mass (mass change.png) — the entered mass compared with 2x and 0.5x that mass, same spring.
@@ -31,8 +34,9 @@ Key observations
 •  Damping shrinks the peaks each bounce until the mass settles.
 
 *How to run*
+
 pip install numpy matplotlib
-python spring_mass.py
+python mass_sping.py
 Enter mass (kg), spring stiffness (N/m), and initial displacement (m) when prompted. The two graph will be plotted.
 What I learned
 •  How Hooke's law and inertia together produce vibration, and where w = sqrt(k / m) comes from.
